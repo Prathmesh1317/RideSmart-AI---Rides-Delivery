@@ -1,0 +1,2 @@
+import 'dotenv/config';import mongoose from 'mongoose';import bcrypt from 'bcryptjs';import {User} from './models.js';
+await mongoose.connect(process.env.MONGO_URI);for(const role of ['rider','driver','admin','vendor','dispatch']) await User.updateOne({email:role+'@demo.test'},{$setOnInsert:{name:role,email:role+'@demo.test',password:await bcrypt.hash('Demo12345!',12),role,approved:true}},{upsert:true});await mongoose.disconnect();

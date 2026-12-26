@@ -1,0 +1,80 @@
+.ride-option-box{border:1px solid var(--line);background:var(--ivory);border-radius:14px;padding:13px;margin:14px 0}
+.ride-option-box h3{display:flex;align-items:center;gap:7px;color:var(--teal);font-size:16px;font-weight:750;margin:0 0 9px}
+.ride-option-box label{margin-top:8px}
+.ride-option-box input,.ride-option-box select{margin-bottom:0}
+.ride-option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ride-advice,.ride-discount-tip,.traffic-summary{padding:12px;border:1px solid var(--line);background:var(--card);border-radius:11px;display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.ride-advice>span{display:flex;align-items:center;gap:6px;font-weight:700;color:var(--teal);font-size:13px}
+.ride-advice>strong{font-size:23px;color:var(--teal)}
+.ride-advice p,.ride-discount-tip p,.traffic-summary span{font-size:12px;color:var(--muted)}
+.traffic-summary strong{color:var(--teal);font-size:14px}
+.ride-discount-tip strong{color:var(--teal)}
+.ride-check{display:flex!important;align-items:center;gap:8px;font-size:12px!important}
+.ride-check input{width:auto!important;accent-color:#17645F}
+.otp-mode{background:var(--coral-tint);padding:8px;border-radius:8px;font-size:12px;color:var(--ink);margin-bottom:8px}
+.otp-code{display:flex;align-items:end;gap:8px;margin-top:10px;flex-wrap:wrap}
+.otp-code label{flex:1 1 110px}
+.otp-code button{margin-bottom:0}
+.otp-verified{display:flex;align-items:center;gap:6px;color:var(--teal);font-weight:650;font-size:13px;padding:7px 0}
+.payment-record{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0;background:var(--ivory);display:grid;gap:5px;font-size:13px}
+.payment-record .payment-line{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.payment-record p{font-size:12px;color:var(--muted);margin:0}
+.payment-state{font-size:12px;font-weight:700;padding:5px 9px;border-radius:20px;background:var(--tint);color:var(--teal)}
+.payment-state.warning{background:var(--coral-tint);color:var(--ink)}
+.payment-table-wrap{overflow:auto}
+.payment-table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}
+.payment-table th,.payment-table td{padding:10px 8px;vertical-align:top;border-bottom:1px solid var(--line);white-space:nowrap}
+.payment-table th{color:var(--teal)}
+.payment-table td small{display:block;color:var(--muted)}
+.payment-table td button{padding:6px 8px;font-size:12px}
+@media(max-width:550px){.ride-option-grid{grid-template-columns:1fr}.ride-option-box{padding:11px}.payment-line{align-items:flex-start!important}}
+
+@media(max-width:720px){
+  .workspace.admin{padding-bottom:145px}
+  .workspace.admin .nav-items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .workspace.admin .nav-items button{min-width:0;white-space:normal}
+  .workspace.admin .notice{bottom:142px}
+}
+
+/* UPI scanner: native dialog provides keyboard focus and Escape handling. */
+.upi-dialog{color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:20px;width:min(440px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:22px;box-shadow:0 24px 80px #102c2b44;margin:auto}
+.upi-dialog::backdrop{background:#102c2b99}
+.upi-dialog-header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.upi-dialog-header h2{display:flex;align-items:center;gap:8px;color:var(--teal);font-size:22px;margin:0}
+.upi-close{padding:7px;display:grid;place-items:center;background:var(--ivory)}
+.upi-amount{font-size:32px;font-weight:800;color:var(--teal);text-align:center;margin:12px 0}
+.upi-scan{display:grid;gap:7px}
+.upi-qr{background:#fff;border-radius:12px;padding:8px;width:min(100%,254px);margin:0 auto 8px}
+.upi-qr img{display:block;width:100%;height:auto}
+.upi-scan p,.upi-state p,.upi-test-note{font-size:13px;color:var(--muted);margin:0;line-height:1.5}
+.upi-open{display:block;text-align:center;border:1px solid var(--line);color:var(--teal);font-weight:700;text-decoration:underline;border-radius:10px;padding:10px}
+.upi-state{background:var(--ivory);border:1px solid var(--line);padding:10px;border-radius:10px;margin:12px 0;display:grid;gap:4px}
+.upi-error{background:var(--coral-tint);padding:10px;border-radius:10px;margin:10px 0}
+.upi-check{width:100%;justify-content:center}
+.upi-success{display:grid;place-items:center;gap:8px;color:var(--teal);background:var(--tint);padding:18px;border-radius:12px}
+.upi-test-note{font-size:12px;margin-top:14px}
+
+/* Recommendation badges fit the existing vehicle cards, also on mobile. */
+.booking-layout .vehicle-card .vehicle-card-info{display:flex;flex:1;flex-direction:column;gap:4px;min-width:0}
+.booking-layout .vehicle-card .recommendation-badge{display:inline-flex;align-items:center;align-self:flex-start;gap:4px;color:var(--teal);background:var(--tint);border:1px solid var(--line);padding:3px 6px;border-radius:6px;font-size:10px;line-height:1.25;font-weight:750;white-space:normal}
+.booking-layout .recommendation-note{background:var(--field);margin-bottom:10px}
+.booking-layout .vehicle-estimate{max-width:36%;font-size:12px;white-space:normal}
+.booking-layout .vehicle-card small{overflow-wrap:anywhere}
+
+/* OTP only: responsive controls using the existing light/dark theme. */
+.otp-channels{border:0;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;min-width:0}
+.otp-channels legend{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.otp-channels button{display:flex;align-items:center;gap:8px;min-width:0;text-align:left;border:1px solid var(--line);border-radius:10px;padding:11px 9px;background:var(--card);color:var(--teal);font-size:13px;margin:0}
+.otp-channels button span{flex:1;min-width:0;font-weight:700}
+.otp-channels button small{display:block;margin-top:3px;color:var(--muted);font-size:11px;font-weight:500}
+.otp-channels button svg{flex-shrink:0}
+.otp-channels button.selected{border-color:var(--teal);background:var(--tint);box-shadow:inset 0 0 0 1px var(--teal)}
+.otp-channels button:disabled{opacity:.5;cursor:not-allowed}
+.otp-send{width:100%;margin-top:6px}
+.otp-switch{background:transparent!important;color:var(--teal)!important;text-align:left;font-size:12px;text-decoration:underline;margin-top:7px;padding:4px 0}
+.new-otp-code{align-items:flex-end;gap:8px}
+.new-otp-code input{font-size:20px;font-weight:700;letter-spacing:.3em;font-variant-numeric:tabular-nums;text-align:center}
+.new-otp-code label{flex:1 1 150px;min-width:0}
+.new-otp-code>p{flex:1 0 100%;margin:0}
+.otp-feedback{margin:10px 0 0;overflow-wrap:anywhere;line-height:1.5}
+@media(max-width:380px){.otp-channels{grid-template-columns:1fr}.new-otp-code button{width:100%}}

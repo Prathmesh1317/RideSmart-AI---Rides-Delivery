@@ -1,0 +1,36 @@
+/* Small additions for history, approvals and driver availability. */
+.list-filters{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 18px}
+.list-filters label{flex:1 1 145px;min-width:0}
+.list-filters input,.list-filters select{margin-bottom:0}
+.list-pagination,.list-show-more{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:16px;margin-top:10px;border-top:1px solid var(--line)}
+.list-pagination>span,.list-show-more>span,.list-pagination div>span{font-size:12px;color:var(--muted)}
+.list-pagination>div,.list-show-more>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.list-pagination button{width:36px;height:36px;padding:0}
+.list-show-more{justify-content:center;flex-direction:column}
+.list-show-more button{background:#17645F;color:white}
+.history-heading{font-size:16px;color:var(--teal);font-weight:750;margin:18px 0 10px}
+.history-divider{border-top:1px solid var(--line);margin-top:16px;padding-top:2px}
+.approval-details{min-width:0;overflow-wrap:anywhere}
+.decline-request{margin-top:10px}
+.decline-form{max-width:470px;background:var(--ivory);border:1px solid var(--line);padding:12px;border-radius:10px}
+.decline-form select{margin-bottom:0}
+.decline-note{display:flex;align-items:center;gap:7px;color:var(--muted);margin-bottom:8px;font-size:12px}
+.driver-report-box{border:1px solid var(--line);border-left:3px solid var(--coral);border-radius:9px;background:var(--ivory);padding:10px 12px;margin:10px 0}
+.driver-report-box strong{font-size:13px;display:flex;align-items:center;gap:6px;color:var(--ink)}
+.driver-report-box p{font-size:12px;margin-top:5px;overflow-wrap:anywhere}
+.driver-report-box small{color:var(--muted)}
+.availability-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.availability-metrics div{padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--ivory);min-width:0}
+.availability-metrics small{display:block;color:var(--muted);font-size:11px}
+.availability-metrics strong{display:block;color:var(--teal);font-size:25px;margin-top:4px}
+.service-note{margin:12px 0;font-size:12px;color:var(--muted)}
+.coverage-row{border-top:1px solid var(--line);padding:12px 0;display:flex;flex-direction:column;gap:7px;overflow-wrap:anywhere}
+.coverage-row>div>strong{font-size:13px}
+.coverage-row>div>p{font-size:12px;margin-top:3px}
+.coverage-badge{align-self:flex-start;padding:6px 9px;border-radius:7px;font-size:12px;font-weight:650;background:var(--ivory);border:1px solid var(--line);color:var(--ink)}
+.coverage-warning{background:var(--coral-tint);color:#943825}
+.coverage-available{background:var(--tint);color:var(--teal)}
+.darkmode .coverage-warning{color:#ffd3c3}
+.driver-availability-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.driver-service-note{font-size:12px;color:#E7F0EC;margin-top:8px}
+@media(max-width:720px){.list-filters{gap:8px}.list-filters label{flex:1 1 100%}.availability-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.driver-availability-actions{gap:5px}.driver-availability-actions button{font-size:11px}.driver-service-note{font-size:11px}}
